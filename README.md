@@ -1,6 +1,4 @@
 # Vulkan Base
-Basic Vulkan Project Setup
-
 Build Requirements:
 - LunarG Vulkan SDK
 - Visual Studio Code

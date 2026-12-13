@@ -3,7 +3,7 @@
 A bare-bones Vulkan project for Windows on Visual Studio Code, using GLFW and GLM.
 
 ## Requirements
-- Visual Studio 2022 with "Desktop development with C++" (includes CMake)
+- [Visual Studio 2022](https://aka.ms/vs/17/release/vs_community.exe) with "Desktop development with C++" (includes CMake)
 - [LunarG Vulkan SDK](https://vulkan.lunarg.com/sdk/home)
 - [Git](https://git-scm.com/downloads)
 - Visual Studio Code with C/C++ and [CMake Tools](https://marketplace.visualstudio.com/items?itemName=ms-vscode.cmake-tools) extensions
